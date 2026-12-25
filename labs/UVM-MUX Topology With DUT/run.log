@@ -1,0 +1,214 @@
+# vsim work.top "+UVM_VERBOSITY=150" "+UVM_RESOURCE_DB_TRACE" -l run.log 
+# Start time: 20:34:01 on Mar 24,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# Loading sv_std.std
+# Loading mtiUvm.uvm_pkg
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading work.muxdut(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading C:/questasim64_10.7c/uvm-1.1d\win64\uvm_dpi.dll
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [NSTVERB] Non-standard verbosity value, using provided '150'.
+# UVM_WARNING @ 0: reporter [BDTYP] Cannot create a component of type 'test' because it is not registered with the factory.
+# UVM_FATAL @ 0: reporter [INVTST] Requested test from call to run_test(test) not found.
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    1
+# UVM_WARNING :    1
+# UVM_ERROR :    0
+# UVM_FATAL :    1
+# ** Report counts by id
+# [BDTYP]     1
+# [INVTST]     1
+# [NSTVERB]     1
+# ** Note: $finish    : C:/questasim64_10.7c/win64/../verilog_src/uvm-1.1d/src/base/uvm_report_object.svh(292)
+#    Time: 0 ns  Iteration: 0  Instance: /top
+# 1
+# Break in Function uvm_pkg/uvm_report_object::die at C:/questasim64_10.7c/win64/../verilog_src/uvm-1.1d/src/base/uvm_report_object.svh line 292
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 20:34:55 on Mar 24,2026
+# vlog -reportprogress 300 top.sv 
+# ** Note: (vlog-2286) top.sv(1): Using implicit +incdir+C:/questasim64_10.7c/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+# -- Compiling package top_sv_unit
+# -- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+# -- Compiling interface muxinter
+# -- Compiling module muxdut
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 20:34:58 on Mar 24,2026, Elapsed time: 0:00:03
+# Errors: 0, Warnings: 0
+# End time: 20:35:02 on Mar 24,2026, Elapsed time: 0:01:01
+# Errors: 0, Warnings: 0
+# vsim work.top "+UVM_VERBOSITY=150" "+UVM_RESOURCE_DB_TRACE" -l run.log 
+# Start time: 20:35:02 on Mar 24,2026
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading mtiUvm.uvm_pkg
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading work.muxdut(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading C:/questasim64_10.7c/uvm-1.1d\win64\uvm_dpi.dll
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [NSTVERB] Non-standard verbosity value, using provided '150'.
+# UVM_FATAL @ 0: reporter [NOCOMP] No components instantiated. You must either instantiate at least one component before calling run_test or use run_test to do so. To run a test using run_test, use +UVM_TESTNAME or supply the test name in the argument to run_test(). Exiting simulation.
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    1
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    1
+# ** Report counts by id
+# [NOCOMP]     1
+# [NSTVERB]     1
+# ** Note: $finish    : C:/questasim64_10.7c/win64/../verilog_src/uvm-1.1d/src/base/uvm_report_object.svh(292)
+#    Time: 0 ns  Iteration: 0  Instance: /top
+# 1
+# Break in Function uvm_pkg/uvm_report_object::die at C:/questasim64_10.7c/win64/../verilog_src/uvm-1.1d/src/base/uvm_report_object.svh line 292
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 20:37:17 on Mar 24,2026
+# vlog -reportprogress 300 top.sv 
+# ** Note: (vlog-2286) top.sv(1): Using implicit +incdir+C:/questasim64_10.7c/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+# -- Compiling package top_sv_unit
+# -- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+# -- Compiling interface muxinter
+# -- Compiling module muxdut
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 20:37:20 on Mar 24,2026, Elapsed time: 0:00:03
+# Errors: 0, Warnings: 0
+# End time: 20:37:22 on Mar 24,2026, Elapsed time: 0:02:20
+# Errors: 0, Warnings: 0
+# vsim work.top "+UVM_RESOURCE_DB_TRACE" -l run.log 
+# Start time: 20:37:23 on Mar 24,2026
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading mtiUvm.uvm_pkg
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading work.muxdut(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading C:/questasim64_10.7c/uvm-1.1d\win64\uvm_dpi.dll
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(215) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(216) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test phases_test...
+# UVM_INFO environment.sv(14) @ 0: uvm_test_top.env_h [env_h] MESSAGE IS FROM ENVIRONMENT BUILD PHASE WITH NONE
+# UVM_INFO agent.sv(18) @ 0: uvm_test_top.env_h.agt_h [AGENT] MESSAGE IS FROM BUILD PHASE WITH NONE
+# UVM_INFO agent_1.sv(11) @ 0: uvm_test_top.env_h.agt_h_1 [AGENT_1] AGENT_1 BUILD_PHASE
+# UVM_INFO agent.sv(24) @ 0: uvm_test_top.env_h.agt_h [AGENT] MESSAGE IS FROM AGENT CONNECT PHASE WITH MEDIUM
+# UVM_INFO @ 0: reporter [UVMTOP] UVM testbench topology:
+# --------------------------------------------------------------
+# Name                       Type                    Size  Value
+# --------------------------------------------------------------
+# uvm_test_top               phases_test             -     @466 
+#   env_h                    environment             -     @473 
+#     agt_h                  agent                   -     @480 
+#       drv_h                mem_driver              -     @494 
+#         rsp_port           uvm_analysis_port       -     @509 
+#         seq_item_port      uvm_seq_item_pull_port  -     @501 
+#       mon_h                monitor                 -     @626 
+#       sqr_h                mem_sequencer           -     @517 
+#         rsp_export         uvm_analysis_export     -     @524 
+#         seq_item_export    uvm_seq_item_pull_imp   -     @618 
+#         arbitration_queue  array                   0     -    
+#         lock_queue         array                   0     -    
+#         num_last_reqs      integral                32    'd1  
+#         num_last_rsps      integral                32    'd1  
+#     agt_h_1                agent_1                 -     @487 
+#       mon_h_1              monitor_1               -     @638 
+# --------------------------------------------------------------
+# 
+# UVM_INFO mem_driver.sv(10) @ 0: uvm_test_top.env_h.agt_h.drv_h [uvm_test_top.env_h.agt_h.drv_h] END OF ELABORATION
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    9
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [AGENT]     2
+# [AGENT_1]     1
+# [Questa UVM]     2
+# [RNTST]     1
+# [UVMTOP]     1
+# [env_h]     1
+# [uvm_test_top.env_h.agt_h.drv_h]     1
+# ** Note: $finish    : C:/questasim64_10.7c/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 0 ns  Iteration: 215  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at C:/questasim64_10.7c/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh line 430
+# End time: 20:38:56 on Mar 24,2026, Elapsed time: 0:01:33
+# Errors: 0, Warnings: 0

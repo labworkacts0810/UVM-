@@ -1,0 +1,102 @@
+# vsim work.seq_item_tb "+UVM_VERBOSITY=UVM_LOW" -l run.log 
+# Start time: 23:48:24 on Jul 31,2024
+# ** Error: (vsim-7) Failed to open info file "D:/VLSI Insights/UVM/19 June 2024/Codes/01_sequence_item_methods/compare & copy/work/_info" in read mode.
+# No such file or directory. (errno = ENOENT)
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# ** Error: (vopt-7) Failed to open info file "D:/VLSI Insights/UVM/19 June 2024/Codes/01_sequence_item_methods/compare & copy/work/_info" in read mode.
+# No such file or directory. (errno = ENOENT)
+# Optimization failed
+# ** Error: (vopt-1933) Unable to create temporary directory D:/VLSI Insights/UVM/19 June 2024/Codes/01_sequence_item_methods/compare & copy/work/_tempmsg
+# No such file or directory. (errno = ENOENT)
+# Error loading design
+# Error: Error loading design
+#        Pausing macro execution
+# MACRO ./run.do PAUSED at line 3
+do run.do
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 23:48:47 on Jul 31,2024
+# vlog -reportprogress 300 seq_item4_tb.sv 
+# ** Note: (vlog-2286) seq_item4_tb.sv(1): Using implicit +incdir+C:/questasim64_10.7c/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+# -- Compiling package seq_item4_tb_sv_unit
+# -- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+# -- Compiling module seq_item_tb
+# ** Warning: seq_item4_tb.sv(10): (vlog-2240) Treating stand-alone use of function 'randomize' as an implicit VOID cast.
+# ** Warning: seq_item4_tb.sv(11): (vlog-2240) Treating stand-alone use of function 'randomize' as an implicit VOID cast.
+# 
+# Top level modules:
+# 	seq_item_tb
+# End time: 23:48:48 on Jul 31,2024, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 2
+# vsim work.seq_item_tb "+UVM_VERBOSITY=UVM_LOW" -l run.log 
+# Start time: 23:48:24 on Jul 31,2024
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: seq_item4_tb.sv(10): (vopt-2240) Treating stand-alone use of function 'randomize' as an implicit VOID cast.
+# ** Warning: seq_item4_tb.sv(11): (vopt-2240) Treating stand-alone use of function 'randomize' as an implicit VOID cast.
+# Loading sv_std.std
+# Loading mtiUvm.uvm_pkg
+# Loading work.seq_item4_tb_sv_unit(fast)
+# Loading work.seq_item_tb(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading C:/questasim64_10.7c/uvm-1.1d\win64\uvm_dpi.dll
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# -----------------------------------
+# Name      Type          Size  Value
+# -----------------------------------
+# seq_item  mem_seq_item  -     @466 
+#   addr    integral      4     'he  
+#   wr_en   integral      1     'h1  
+#   rd_en   integral      1     'h0  
+#   wdata   integral      8     'hc  
+# -----------------------------------
+# ------------------------------------
+# Name       Type          Size  Value
+# ------------------------------------
+# seq_item1  mem_seq_item  -     @470 
+#   addr     integral      4     'hb  
+#   wr_en    integral      1     'h0  
+#   rd_en    integral      1     'h1  
+#   wdata    integral      8     'he  
+# ------------------------------------
+# UVM_INFO @ 0: reporter [MISCMP] Miscompare for seq_item.addr: lhs = 'he : rhs = 'hb
+# UVM_INFO @ 0: reporter [MISCMP] 1 Miscompare(s) for object seq_item1@470 vs. seq_item@466
+# UVM_ERROR seq_item4_tb.sv(19) @ 0: reporter [FALSE CONDITION FOR COMPARE METHOD] seq_item is not matching with seq_item1
+# -----------------------------------
+# Name      Type          Size  Value
+# -----------------------------------
+# seq_item  mem_seq_item  -     @466 
+#   addr    integral      4     'he  
+#   wr_en   integral      1     'h1  
+#   rd_en   integral      1     'h0  
+#   wdata   integral      8     'hc  
+# -----------------------------------
+# ------------------------------------
+# Name       Type          Size  Value
+# ------------------------------------
+# seq_item1  mem_seq_item  -     @470 
+#   addr     integral      4     'he  
+#   wr_en    integral      1     'h1  
+#   rd_en    integral      1     'h0  
+#   wdata    integral      8     'hc  
+# ------------------------------------
+# UVM_INFO seq_item4_tb.sv(30) @ 0: reporter [TRUE CONDITION] [after_copy]seq_item matching with seq_item1
+# End time: 23:58:22 on Jul 31,2024, Elapsed time: 0:09:58
+# Errors: 1, Warnings: 2
