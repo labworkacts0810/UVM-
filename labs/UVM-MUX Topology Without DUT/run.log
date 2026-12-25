@@ -1,0 +1,197 @@
+# vsim work.top "+UVM_VERBOSITY=150" "+UVM_RESOURCE_DB_TRACE" -l run.log 
+# Start time: 18:42:58 on Aug 10,2024
+# ** Note: (vsim-3812) Design is being optimized...
+# Loading sv_std.std
+# Loading mtiUvm.uvm_pkg
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading C:/questasim64_10.7c/uvm-1.1d\win64\uvm_dpi.dll
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [NSTVERB] Non-standard verbosity value, using provided '150'.
+# UVM_INFO @ 0: reporter [RNTST] Running test phases_test...
+# UVM_INFO environment.sv(14) @ 0: uvm_test_top.env_h [env_h] MESSAGE IS FROM ENVIRONMENT BUILD PHASE WITH NONE
+# UVM_INFO agent.sv(18) @ 0: uvm_test_top.env_h.agt_h [AGENT] MESSAGE IS FROM BUILD PHASE WITH NONE
+# UVM_INFO mem_driver.sv(10) @ 0: uvm_test_top.env_h.agt_h.drv_h [DRIVER] MESSAGE IS FROM OLD DRIVER BUILD PHASE WITH NONE
+# UVM_INFO mem_driver.sv(11) @ 0: uvm_test_top.env_h.agt_h.drv_h [DRIVER] MESSAGE IS FROM OLD DRIVER BUILD PHASE WITH LOW
+# UVM_INFO agent_1.sv(11) @ 0: uvm_test_top.env_h.agt_h_1 [AGENT_1] AGENT_1 BUILD_PHASE
+# UVM_INFO @ 0: reporter [UVMTOP] UVM testbench topology:
+# --------------------------------------------------------------
+# Name                       Type                    Size  Value
+# --------------------------------------------------------------
+# uvm_test_top               phases_test             -     @466 
+#   env_h                    environment             -     @473 
+#     agt_h                  agent                   -     @480 
+#       drv_h                mem_driver              -     @494 
+#         rsp_port           uvm_analysis_port       -     @509 
+#         seq_item_port      uvm_seq_item_pull_port  -     @501 
+#       mon_h                monitor                 -     @626 
+#       sqr_h                mem_sequencer           -     @517 
+#         rsp_export         uvm_analysis_export     -     @524 
+#         seq_item_export    uvm_seq_item_pull_imp   -     @618 
+#         arbitration_queue  array                   0     -    
+#         lock_queue         array                   0     -    
+#         num_last_reqs      integral                32    'd1  
+#         num_last_rsps      integral                32    'd1  
+#     agt_h_1                agent_1                 -     @487 
+#       mon_h_1              monitor_1               -     @638 
+# --------------------------------------------------------------
+# 
+# UVM_INFO environment.sv(19) @ 0: uvm_test_top.env_h [uvm_test_top.env_h] END OF ELABORATION
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    9
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [AGENT]     1
+# [AGENT_1]     1
+# [DRIVER]     2
+# [NSTVERB]     1
+# [RNTST]     1
+# [UVMTOP]     1
+# [env_h]     1
+# [uvm_test_top.env_h]     1
+# ** Note: $finish    : C:/questasim64_10.7c/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 0 ns  Iteration: 215  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at C:/questasim64_10.7c/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh line 430
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 18:46:24 on Aug 10,2024
+# vlog -reportprogress 300 top.sv 
+# ** Note: (vlog-2286) top.sv(2): Using implicit +incdir+C:/questasim64_10.7c/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+# -- Compiling package top_sv_unit
+# -- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 18:46:24 on Aug 10,2024, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 18:46:26 on Aug 10,2024, Elapsed time: 0:03:28
+# Errors: 0, Warnings: 0
+# vsim work.top "+UVM_VERBOSITY=150" "+UVM_RESOURCE_DB_TRACE" -l run.log 
+# Start time: 18:46:26 on Aug 10,2024
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading mtiUvm.uvm_pkg
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading C:/questasim64_10.7c/uvm-1.1d\win64\uvm_dpi.dll
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [NSTVERB] Non-standard verbosity value, using provided '150'.
+# UVM_INFO @ 0: reporter [RNTST] Running test phases_test...
+# UVM_INFO environment.sv(14) @ 0: uvm_test_top.env_h [env_h] MESSAGE IS FROM ENVIRONMENT BUILD PHASE WITH NONE
+# UVM_INFO agent.sv(18) @ 0: uvm_test_top.env_h.agt_h [AGENT] MESSAGE IS FROM BUILD PHASE WITH NONE
+# UVM_INFO agent_1.sv(11) @ 0: uvm_test_top.env_h.agt_h_1 [AGENT_1] AGENT_1 BUILD_PHASE
+# UVM_INFO @ 0: reporter [UVMTOP] UVM testbench topology:
+# --------------------------------------------------------------
+# Name                       Type                    Size  Value
+# --------------------------------------------------------------
+# uvm_test_top               phases_test             -     @466 
+#   env_h                    environment             -     @473 
+#     agt_h                  agent                   -     @480 
+#       drv_h                mem_driver              -     @494 
+#         rsp_port           uvm_analysis_port       -     @509 
+#         seq_item_port      uvm_seq_item_pull_port  -     @501 
+#       mon_h                monitor                 -     @626 
+#       sqr_h                mem_sequencer           -     @517 
+#         rsp_export         uvm_analysis_export     -     @524 
+#         seq_item_export    uvm_seq_item_pull_imp   -     @618 
+#         arbitration_queue  array                   0     -    
+#         lock_queue         array                   0     -    
+#         num_last_reqs      integral                32    'd1  
+#         num_last_rsps      integral                32    'd1  
+#     agt_h_1                agent_1                 -     @487 
+#       mon_h_1              monitor_1               -     @638 
+# --------------------------------------------------------------
+# 
+# UVM_INFO mem_driver.sv(10) @ 0: uvm_test_top.env_h.agt_h.drv_h [uvm_test_top.env_h.agt_h.drv_h] END OF ELABORATION
+# UVM_INFO @ 0: reporter [UVMTOP] UVM testbench topology:
+# --------------------------------------------------------------
+# Name                       Type                    Size  Value
+# --------------------------------------------------------------
+# uvm_test_top               phases_test             -     @466 
+#   env_h                    environment             -     @473 
+#     agt_h                  agent                   -     @480 
+#       drv_h                mem_driver              -     @494 
+#         rsp_port           uvm_analysis_port       -     @509 
+#         seq_item_port      uvm_seq_item_pull_port  -     @501 
+#       mon_h                monitor                 -     @626 
+#       sqr_h                mem_sequencer           -     @517 
+#         rsp_export         uvm_analysis_export     -     @524 
+#         seq_item_export    uvm_seq_item_pull_imp   -     @618 
+#         arbitration_queue  array                   0     -    
+#         lock_queue         array                   0     -    
+#         num_last_reqs      integral                32    'd1  
+#         num_last_rsps      integral                32    'd1  
+#     agt_h_1                agent_1                 -     @487 
+#       mon_h_1              monitor_1               -     @638 
+# --------------------------------------------------------------
+# 
+# UVM_INFO environment.sv(19) @ 0: uvm_test_top.env_h [uvm_test_top.env_h] END OF ELABORATION
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    9
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [AGENT]     1
+# [AGENT_1]     1
+# [NSTVERB]     1
+# [RNTST]     1
+# [UVMTOP]     2
+# [env_h]     1
+# [uvm_test_top.env_h]     1
+# [uvm_test_top.env_h.agt_h.drv_h]     1
+# ** Note: $finish    : C:/questasim64_10.7c/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 0 ns  Iteration: 215  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at C:/questasim64_10.7c/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh line 430
